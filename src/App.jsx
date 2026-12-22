@@ -13,7 +13,7 @@ const sections = ['experience', 'projects', 'skills', 'education', 'contact']
 const email = 'juarezjorge.ar@gmail.com'
 
 export default function App() {
-  const [lang, setLang] = useState('es')
+  const [lang, setLang] = useState('en')
   const [open, setOpen] = useState(false)
   const t = copy[lang]
   useEffect(() => { document.documentElement.lang = lang }, [lang])

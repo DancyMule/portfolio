@@ -1,7 +1,7 @@
 import { createContext, useContext } from 'react'
 import { copy } from './data/profile'
 
-export const Locale = createContext('es')
+export const Locale = createContext('en')
 
 export function useLocale() {
   const lang = useContext(Locale)

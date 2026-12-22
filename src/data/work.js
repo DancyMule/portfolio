@@ -20,9 +20,14 @@ export const jobs = [
     period: { es: 'Oct 2024 – Mar 2026', en: 'Oct 2024 – Mar 2026', de: 'Okt. 2024 – März 2026' },
     role: 'Android Developer',
     description: {
-      es: 'Lideré el desarrollo Android de Farmacias San Pablo y RadioShack México, y la parte técnica de Circle K Business. Desarrollé la venta e impresión de boletos del Tren Interoceánico en terminales Verifone X990. También participé en el desarrollo Android de Office Depot México y trabajé en SIDI, los dos portales de Essad Signguard Pro y el mantenimiento de Alsuper y Woolworth.',
-      en: 'I led Android development for Farmacias San Pablo and RadioShack México and served as tech lead for Circle K Business. I built ticket sales and printing on Verifone X990 terminals for Tren Interoceánico. I also contributed to the Office Depot México Android app and worked on SIDI, both Essad Signguard Pro portals and maintenance for Alsuper and Woolworth.',
-      de: 'Ich leitete die Android-Entwicklung für Farmacias San Pablo und RadioShack México sowie die technische Umsetzung von Circle K Business. Für den Tren Interoceánico entwickelte ich den Fahrkartenverkauf und -druck auf Verifone-X990-Terminals. Außerdem arbeitete ich an der Android-App von Office Depot México, an SIDI, beiden Portalen von Essad Signguard Pro sowie der Wartung von Alsuper und Woolworth.',
+      es: 'Lideré el desarrollo Android de Farmacias San Pablo y RadioShack México, y la parte técnica de Circle K Business. Desarrollé la venta e impresión de boletos del Tren Interoceánico en terminales Verifone X990. También participé en el desarrollo Android de Office Depot México y trabajé en los dos portales de Essad Signguard Pro y el mantenimiento de Alsuper y Woolworth.',
+      en: 'I led Android development for Farmacias San Pablo and RadioShack México and served as tech lead for Circle K Business. I built ticket sales and printing on Verifone X990 terminals for Tren Interoceánico. I also contributed to the Office Depot México Android app and worked on both Essad Signguard Pro portals and maintenance for Alsuper and Woolworth.',
+      de: 'Ich leitete die Android-Entwicklung für Farmacias San Pablo und RadioShack México sowie die technische Umsetzung von Circle K Business. Für den Tren Interoceánico entwickelte ich den Fahrkartenverkauf und -druck auf Verifone-X990-Terminals. Außerdem arbeitete ich an der Android-App von Office Depot México, an beiden Portalen von Essad Signguard Pro sowie der Wartung von Alsuper und Woolworth.',
+    },
+    privateProjects: {
+      es: 'SIDI para la Fiscalía de Baja California y el sistema web de gestión de abogados.',
+      en: 'SIDI for the Baja California Prosecutor’s Office and a web application for lawyer management.',
+      de: 'SIDI für die Staatsanwaltschaft von Baja California und eine Webanwendung zur Anwaltsverwaltung.',
     },
     tech: ['Kotlin', 'MVVM', 'Firebase', 'Angular 21', 'AWS'],
     links: [

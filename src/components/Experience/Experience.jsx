@@ -20,6 +20,9 @@ function Work({ item }) {
       </div>
       <div>
         <p>{description[lang]}</p>
+        {item.privateProjects && (
+          <p><strong>{t.privateIntro}</strong> · {item.privateProjects[lang]}</p>
+        )}
         <ul className="tags">{tech.map(label => <li key={label}>{label}</li>)}</ul>
         <div className="links">
           {item.private && <small><i className="fa-solid fa-lock" /> {t.restricted}</small>}

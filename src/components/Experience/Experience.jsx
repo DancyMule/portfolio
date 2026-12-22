@@ -2,6 +2,11 @@ import PropTypes from 'prop-types'
 import { jobs, projects } from '../../data/work'
 import { useLocale } from '../../locale'
 
+const storeIcons = {
+  'Google Play': 'fa-brands fa-google-play',
+  'App Store': 'fa-brands fa-app-store-ios',
+}
+
 function Work({ item }) {
   const { lang, t } = useLocale()
   const { name, role, period, description, icon, tech, links } = item
@@ -20,8 +25,8 @@ function Work({ item }) {
           {item.private && <small><i className="fa-solid fa-lock" /> {t.restricted}</small>}
           {links?.map(({ name, url, store }) =>
             <a key={url} href={url} target="_blank" rel="noopener noreferrer"
-              aria-label={store ? name + ' · Google Play' : name}>
-              <i className={store ? 'fa-brands fa-google-play' : 'fa-solid fa-arrow-up-right-from-square'} /> {name}
+              aria-label={name === store ? item.name + ' · ' + store : [name, store].filter(Boolean).join(' · ')}>
+              <i aria-hidden="true" className={storeIcons[store] ?? 'fa-solid fa-arrow-up-right-from-square'} /> {name}
             </a>)}
         </div>
       </div>

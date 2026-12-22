@@ -1,5 +1,5 @@
 const play = (name, id, region = 'MX') => ({
-  name, store: true, url: 'https://play.google.com/store/apps/details?id=' + id + (region ? '&gl=' + region : ''),
+  name, store: 'Google Play', url: 'https://play.google.com/store/apps/details?id=' + id + (region ? '&gl=' + region : ''),
 })
 
 export const jobs = [
@@ -20,14 +20,15 @@ export const jobs = [
     period: { es: 'Oct 2024 – Mar 2026', en: 'Oct 2024 – Mar 2026', de: 'Okt. 2024 – März 2026' },
     role: 'Android Developer',
     description: {
-      es: 'Lideré el desarrollo Android de Farmacias San Pablo y RadioShack México, y la parte técnica de Circle K Business. Desarrollé la venta e impresión de boletos del Tren Interoceánico en terminales Verifone X990. También trabajé en SIDI, los dos portales de Essad Signguard Pro y el mantenimiento de Alsuper y Woolworth.',
-      en: 'I led Android development for Farmacias San Pablo and RadioShack México and served as tech lead for Circle K Business. I built ticket sales and printing on Verifone X990 terminals for Tren Interoceánico. I also worked on SIDI, both Essad Signguard Pro portals and maintenance for Alsuper and Woolworth.',
-      de: 'Ich leitete die Android-Entwicklung für Farmacias San Pablo und RadioShack México sowie die technische Umsetzung von Circle K Business. Für den Tren Interoceánico entwickelte ich den Fahrkartenverkauf und -druck auf Verifone-X990-Terminals. Außerdem arbeitete ich an SIDI, beiden Portalen von Essad Signguard Pro sowie der Wartung von Alsuper und Woolworth.',
+      es: 'Lideré el desarrollo Android de Farmacias San Pablo y RadioShack México, y la parte técnica de Circle K Business. Desarrollé la venta e impresión de boletos del Tren Interoceánico en terminales Verifone X990. También participé en el desarrollo Android de Office Depot México y trabajé en SIDI, los dos portales de Essad Signguard Pro y el mantenimiento de Alsuper y Woolworth.',
+      en: 'I led Android development for Farmacias San Pablo and RadioShack México and served as tech lead for Circle K Business. I built ticket sales and printing on Verifone X990 terminals for Tren Interoceánico. I also contributed to the Office Depot México Android app and worked on SIDI, both Essad Signguard Pro portals and maintenance for Alsuper and Woolworth.',
+      de: 'Ich leitete die Android-Entwicklung für Farmacias San Pablo und RadioShack México sowie die technische Umsetzung von Circle K Business. Für den Tren Interoceánico entwickelte ich den Fahrkartenverkauf und -druck auf Verifone-X990-Terminals. Außerdem arbeitete ich an der Android-App von Office Depot México, an SIDI, beiden Portalen von Essad Signguard Pro sowie der Wartung von Alsuper und Woolworth.',
     },
     tech: ['Kotlin', 'MVVM', 'Firebase', 'Angular 21', 'AWS'],
     links: [
       play('San Pablo Farmacia', 'mx.com.farmaciasanpablo'),
       play('RadioShack México', 'com.officedepot.radioshack'),
+      play('Office Depot México', 'com.grupogigante.officedepot'),
       play('Alsuper', 'com.exosfera.alsuper'),
       play('Del Sol / Woolworth', 'gcc.com.delsolandroid'),
     ],
@@ -55,18 +56,21 @@ export const projects = [
       de: 'Ich entwickelte und veröffentlichte eine offline nutzbare App für Gewohnheiten mit Erinnerungen und Wear-OS-Anbindung. Ich erstellte die Synchronisierungs-API und leitete die native iOS-Portierung.',
     },
     tech: ['Kotlin', 'SwiftUI', 'Spring Boot', 'Cloud Run'],
-    links: [play('Google Play', 'com.dancymule.goodhabits')],
+    links: [
+      { name: 'getgoodhabits.app', url: 'https://getgoodhabits.app/' },
+      play('Google Play', 'com.dancymule.goodhabits'),
+      { name: 'App Store', store: 'App Store', url: 'https://apps.apple.com/mx/app/good-habits-recordatorios/id6822897834' },
+    ],
   },
   {
-    name: 'Android · Retail', icon: 'store',
+    name: 'Taluspay (Jobox)', icon: 'store',
     description: {
-      es: 'También participé en el desarrollo Android de Office Depot México y Taluspay, antes conocida como Jobox.',
-      en: 'I also contributed to the Android apps for Office Depot México and Taluspay, formerly Jobox.',
-      de: 'Ich arbeitete auch an den Android-Apps für Office Depot México und Taluspay, ehemals Jobox.',
+      es: 'Participé en el desarrollo de la aplicación Android de Taluspay, antes conocida como Jobox.',
+      en: 'I contributed to the Taluspay Android app, formerly Jobox.',
+      de: 'Ich arbeitete an der Android-App von Taluspay, ehemals Jobox.',
     },
     tech: ['Android'],
-    links: [play('Office Depot México', 'com.grupogigante.officedepot'),
-      play('Taluspay (Jobox)', 'us.jobox.app', null)],
+    links: [play('Google Play', 'us.jobox.app', null)],
   },
   {
     name: 'TecNM Posgrados', period: '12/2025 – 04/2026', icon: 'graduation-cap',

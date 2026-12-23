@@ -1,8 +1,9 @@
-# React + Vite
+# Jorge Juárez · Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portafolio en español, inglés y alemán con React y Vite. Usa Node.js 22.12+ y npm.
 
-Currently, two official plugins are available:
+- Instalar con `npm ci` y ejecutar con `npm run dev`.
+- Validar con `npm run lint` y `npm run build`.
+- Probar la compilación con `npm run preview` en la ruta `/portfolio/`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Los datos están en `src/data/profile.js` y `src/data/work.js`. El CV descargable está en `public/Jorge_Juárez_Resume.pdf`. Al sustituirlo, verifica los datos que se harán públicos. El sitio se compila en `dist/` con la base de GitHub Pages definida en `vite.config.js`.
